@@ -1,0 +1,374 @@
+\documentclass[onecolumn]{IEEEtran}
+\usepackage{stmaryrd}
+\usepackage{amsfonts}
+\usepackage{graphicx,times,amsmath}
+\usepackage{graphics,color}
+\usepackage{graphicx}
+\usepackage{latexsym}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{url}
+\usepackage{subfigure}
+\usepackage{times}
+\usepackage{color}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{cuted}
+\usepackage{mathrsfs}
+\usepackage{graphicx}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{proposition}
+\newtheorem{corollary}{Corollary}
+\newtheorem{definition}{Definition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{remark}{Remark}
+\newtheorem{notation}{Notation}
+\newtheorem{assumption}{Assumption}
+\newtheorem{example}{Example}
+\allowdisplaybreaks
+\newcommand{\blue}[1]{\textcolor[rgb]{0.00,0.00,1.00}{#1}}
+\newcommand{\purple}[1]{\textcolor[rgb]{0.50,0.00,0.50}{#1}}
+\newcommand{\red}[1]{\textcolor[rgb]{1.00,0.00,0.00}{#1}}
+% correct bad hyphenation here
+\hyphenation{op-tical net-works semi-conduc-tor}
+\setcounter{equation}{58}
+\begin{document}
+\begin{center}
+\bf{\Large{Supplementary Material}}
+\end{center}
+
+{\bf{DESCRIPTION}}: This supplementary material includes the information of matrices in the Section IV: Numerical Simulation in the paper ``\emph{Prescribed-Time Synchronization of T-S Fuzzy-Model-Based Reaction-Diffusion Neural Networks With Higher-Order Interactions}''.\\
+
+\textbf{Matrices of model (66):}
+
+\begin{align*}
+	&A^1 = \mathrm{diag}(0.3,0.2,0.1),~~ A^2 = \mathrm{diag}(0.2,0.2,0.2),~~A^3 = \mathrm{diag}(0.4,0.1,0.4), \\
+	&B^1 = \mathrm{diag}(0.2,0.3,0.4),~~B^2 = \mathrm{diag}(0.1,0.3,0.2), ~~B^3 = \mathrm{diag}(0.2,0.5,0.3),\\
+	&C^1 = \begin{pmatrix}
+		1.25& -3.25& -3.25\\
+		-3.25& 1.12& -4.52\\
+		-3.25& 4.42& 1.05
+	\end{pmatrix},~~C^2 = \begin{pmatrix}
+		-1& -3.5& -3.5\\
+		-3.5& 1.2& -5.11\\
+		-3.5& 5.2& 1.05
+	\end{pmatrix},~~C^3 = \begin{pmatrix}
+		1.5&4.4&4.4\\
+		4.4&1.16&-4.6\\
+		4.4&3.15&1.25
+	\end{pmatrix}.
+\end{align*}
+
+{\bf{Matrices of Simulation 1}:}\\
+For the fuzzy model rule $1$, the coupling matrices are chosen as follows:
+\begin{align*}
+	&Q^{1,1}_{3}=\begin{pmatrix}
+		-12 &   10&     2&     0\\
+		7  & -14     &7  &   0\\
+		0    & 0   &  0     &0\\
+		6    & 0     &8   &-14
+	\end{pmatrix}
+	Q^{2,1}_{4}=\begin{pmatrix}
+		-7&    -4&     2&     9\\
+		1    &-8   &-10   & 17\\
+		8    &-4  & -12     &8\\
+		0    & 0     &0     &0
+	\end{pmatrix},
+	Q^{2,1}_{3}=\begin{pmatrix}
+		0&     0&     0&     0\\
+		0  &   0  &   0  &   0\\
+		0    & 5    &-4    &-1\\
+		0     &5    &-4    &-1
+	\end{pmatrix}, \\
+	&W^{1,1}_{3}=\begin{pmatrix}
+		8& 1& -1\\
+		1& 9& 1\\
+		-1& 1& 10
+	\end{pmatrix}, 
+	W^{2,1}_{4}=\begin{pmatrix}
+		5& 5& 3\\
+		5& 6& 4\\
+		3& 4& 6
+	\end{pmatrix},
+	W^{2,1}_{3}=\begin{pmatrix}
+		6& 2& 4\\
+		2& 7& 6\\
+		4& 6& 8
+	\end{pmatrix}.
+\end{align*}
+
+For the fuzzy model rule $2$, the coupling matrices are chosen as follows:
+\begin{align*}
+	&Q^{1,2}_{3}=\begin{pmatrix}
+		-13&     0&     4 &    9\\
+		0   &-15   & 10     &5\\
+		6     &2    &-8   &  0\\
+		4     &0    &10   &-14
+	\end{pmatrix},
+	Q^{2,2}_{4}=\begin{pmatrix}
+		-9&     9&   -10&    10\\
+		0  &   0   &  0     &0\\
+		-4   & 15   &-20   & 9\\
+		5     &6   &-10     &-1
+	\end{pmatrix},
+	Q^{2,2}_{3}=\begin{pmatrix}
+		0&     0&     0 &    0\\
+		8  &  -2  &  -6  &   0\\
+		8    &-2    &-6    & 0\\
+		0     &0     &0     &0
+	\end{pmatrix},\\
+	&W^{1,2}_{3}=\begin{pmatrix}
+		12& 2&3\\
+		2& 14& 1\\
+		3& 1& 10
+	\end{pmatrix},
+	W^{2,2}_{4}=\begin{pmatrix}
+		3& 3& -1\\
+		3& 3& 2\\
+		-1& 2& 3
+	\end{pmatrix},
+	W^{2,2}_{3}=\begin{pmatrix}
+		5& 4& 4\\
+		4& 6& 3\\
+		4& 3& 4
+	\end{pmatrix}. 
+\end{align*}
+
+For the fuzzy model rule $3$, the coupling matrices are chosen as follows:
+\begin{align*}
+	&Q^{1,3}_{3}=\begin{pmatrix}
+		-10& 5& 0& 5\\
+		0& -9& 6& 3\\
+		0& 0& 0& 0\\
+		4& 6& 0& -10
+	\end{pmatrix},
+	Q^{2,3}_{4}=\begin{pmatrix}
+		0& 0& 0& 0\\
+		6& -8& -5& 7\\
+		9& -3& -7& 1\\
+		3& 5& -3& -5
+	\end{pmatrix},
+	Q^{2,3}_{3}=\begin{pmatrix}
+		0& 0& 0& 0\\
+		11& -2& 0& -9\\
+		0& 0& 0& 0\\
+		11& -2& 0& -9
+	\end{pmatrix},\\
+	&W^{1,3}_{3}=\begin{pmatrix}
+		2& 2& -2\\
+		2& 3& 3\\
+		-2& 3& 2
+	\end{pmatrix},
+	W^{2,3}_{4}=\begin{pmatrix}
+		2& 1& 1\\
+		1& 3& 2\\
+		1& 2& 2
+	\end{pmatrix},
+	W^{2,3}_{3}=\begin{pmatrix}
+		4& 2& 1\\
+		2& 7& 1\\
+		1& 1& 6
+	\end{pmatrix}. 
+\end{align*}
+
+Then, based on ROT, the topological and intrinsic coupling matrices are combined together to derive the union matrices as:
+\begin{align*}
+	&Q^1_{[11]}=\begin{pmatrix}
+		-131&    60&    26 &   45\\
+		61  &-152   &  6   & 85\\
+		40    &10   &-84   & 34\\
+		48    &30   & 40  &-118
+	\end{pmatrix}, 
+	Q^1_{[22]}=\begin{pmatrix}
+		-150&    66 &   30&    54\\
+		69  &-174  &   3  & 102\\
+		48   & 11  &-100 &   41\\
+		54   & 35  &  44  &-133
+	\end{pmatrix},\\
+	&Q^1_{[33]}=\begin{pmatrix}
+		-162&    76&    32&    54\\
+		76  &-188 &   10  & 102\\
+		48    &16  &-104   & 40\\
+		60    &40    &48  &-148
+	\end{pmatrix},
+	Q^1_{[12]}=Q^1_{[21]}=\begin{pmatrix}
+		-47&   -10&    12 &   45\\
+		12  & -54 &  -43   & 85\\
+		40  & -10   &-68   & 38\\
+		6   & 10     &0   &-16
+	\end{pmatrix},\\
+	&Q^1_{[13]}=Q^1_{[31]}=\begin{pmatrix}
+		-9&   -22&     4&    27\\
+		-4  & -10   &-37 &   51\\
+		24    & 8 &  -52    &20\\
+		-6    &20   &-24    &10
+	\end{pmatrix},
+	Q^1_{[23]}=Q^1_{[32]}=\begin{pmatrix}
+		-40&    -6&    10 &   36\\
+		11  & -46  & -33    &68\\
+		32   & 14   &-72 &   26\\
+		6   & 30   &-16   &-20
+	\end{pmatrix},\\
+	&Q^2_{[11]}=\begin{pmatrix}
+		-183&    27&    18 &  138\\
+		40  &-190    &90    &60\\
+		100   & 59&  -186 &   27\\
+		63    &18    &90  &-171
+	\end{pmatrix},
+	Q^2_{[22]}=\begin{pmatrix}
+		-209&    27&    26&   156\\
+		48  &-222 &  104   & 70\\
+		120   & 61 & -208    &27\\
+		71   & 18  & 110  &-199
+	\end{pmatrix},\\
+	&Q^2_{[33]}=\begin{pmatrix}
+		-157&    27&    10&   120\\
+		32  &-158    &76   & 50\\
+		80    &57  &-164    &27\\
+		55   & 18   & 70  &-143
+	\end{pmatrix},
+	Q^2_{[12]}=Q^2_{[21]}=\begin{pmatrix}
+		-53&    27 &  -22&    48\\
+		32  & -38    &-4    &10\\
+		32    &41 & -100    &27\\
+		23    &18   &-10  & -31
+	\end{pmatrix},\\
+	&Q^2_{[13]}=Q^2_{[31]}=\begin{pmatrix}
+		-30&    -9&    22&    17\\
+		32   &-53   &  6    &15\\
+		54 &  -17 &  -28  &  -9\\
+		7    &-6    &40   &-41
+	\end{pmatrix},
+	Q^2_{[23]}=Q^2_{[32]}=\begin{pmatrix}
+		-31&    18&   -16&    29\\
+		24   &-21   & -8   &  5\\
+		22 &   26 &  -66    &18\\
+		14    &12   &-10   &-16
+	\end{pmatrix},\\
+	&Q^3_{[11]}=\begin{pmatrix}
+		-20&    10&     0&    10\\
+		56   &-42   &  2   &-16\\
+		18  &  -6   &-14     &2\\
+		58    &14   & -6   &-66
+	\end{pmatrix},
+	Q^3_{[22]}=\begin{pmatrix}
+		-30&    15&     0&    15\\
+		95   &-65   &  3   &-33\\
+		27   & -9  & -21   &  3\\
+		98  &  19   & -9  &-108
+	\end{pmatrix},\\
+	&Q^3_{[33]}=\begin{pmatrix}
+		-20&    10&     0&    10\\
+		78   &-46   &  2 &  -34\\
+		18  &  -6  & -14   &  2\\
+		80    &10    &-6   &-84
+	\end{pmatrix},
+	Q^3_{[12]}=Q^3_{[21]}=\begin{pmatrix}
+		-20&    10&     0&    10\\
+		28  & -30   &  7   & -5\\
+		9   & -3    &-7   &  1\\
+		33   & 13    &-3   &-43\\
+	\end{pmatrix},\\
+	&Q^3_{[13]}=Q^3_{[31]}=\begin{pmatrix}
+		20&   -10 &    0&   -10\\
+		17   &  8  & -17&    -8\\
+		9   & -3   & -7   &  1\\
+		6    &-9    &-3     &6\\
+	\end{pmatrix},
+	Q^3_{[23]}=Q^3_{[32]}=\begin{pmatrix}
+		-30&    15&     0&    15\\
+		23  & -45 &    8   & 14\\
+		18    &-6   &-14  &   2\\
+		29    &26   & -6   &-49
+	\end{pmatrix}.
+\end{align*}
+
+The left normalized eigenvectors of $Q^z_{[11]},Q^z_{[22]},Q^z_{[33]}, z=1,2,3,$ are:
+\begin{align*}
+	&\rho^{1,[1]}=(0.27063,0.18286,0.24189,0.30462)^T,~~\rho^{1,[2]}=(0.27137,0.18159,0.22747,0.31957)^T,\\
+	&\rho^{1,[3]}=(0.27127,0.19312,0.23896,0.29665^T,~~\rho^{2,[1]}=(0.28026,0.14853,0.25298,0.31823)^T,\\
+	&\rho^{2,[2]}=(0.28931,0.13368,0.26697,0.31004)^T,~~\rho^{2,[3]}=(0.26886,0.16799,0.23451,0.32864)^T,\\
+	&\rho^{3,[1]}=(0.73819,0.19703,0.00068,0.06410)^T,~~\rho^{3,[2]}=(0.75772,0.18801,0.00630,0.04797)^T,\\
+	&\rho^{3,[3]}=(0.78732,0.17434,0.014826,0.023517)^T.
+\end{align*}
+
+{\bf{Matrices of Simulation 2}:}\\
+For fuzzy model rule $3$, consider six different topological and intrinsic coupling matrices as:
+\begin{align*}
+	&Q^{1,3}_{3}=\begin{pmatrix}
+		-18&     8&     0&    10\\
+		0  & -13    & 8    & 5\\
+		2    & 2   & -4  &   0\\
+		5     &0     &4    &-9
+	\end{pmatrix},
+	Q^{2,3}_{4}=\begin{pmatrix}
+		0 &    0&     0 &    0\\
+		3   & -3  &  -9  &   9\\
+		9     &2 &  -11     &0\\
+		6     &5   & -2    &-9
+	\end{pmatrix},
+	Q^{2,3}_{3}=\begin{pmatrix}
+		0&     0&     0&     0\\
+		5  &  -3  &   0  &  -2\\
+		0    & 0     &0     &0\\
+		5    &-3    & 0    &-2
+	\end{pmatrix},\\
+	&W^{1,3}_{3}=\begin{pmatrix}
+		8& -1& 2\\
+		-1& 12& 3\\
+		2&3& 13
+	\end{pmatrix},
+	W^{2,3}_{4}=\begin{pmatrix}
+		3& 2& 1\\
+		2& 5& 2\\
+		1& 2& 4
+	\end{pmatrix},
+	W^{2,3}_{3}=\begin{pmatrix}
+		5& 1& 1\\
+		1& 6& 2\\
+		1& 2& 6
+	\end{pmatrix}. 
+\end{align*}
+Other parameters and membership functions are the same as Simulation 1. Then, by combining the coupling matrices, the union matrices are:
+\begin{align*}
+	&Q^3_{[11]}=\begin{pmatrix}
+		-144&    64 &    0&    80\\
+		34  &-128  &  37    &57\\
+		43    &22  & -65   &  0\\
+		83     &0    &26  &-109
+	\end{pmatrix},
+	Q^3_{[22]}=\begin{pmatrix}
+		-216&    96&     0&   120\\
+		45  &-189    &51    &93\\
+		69   & 34  &-103     &0\\
+		120    & 7    &38  &-165
+	\end{pmatrix},\\
+	&Q^3_{[33]}=\begin{pmatrix}
+		-234&   104&     0&   130\\
+		42  &-199    &68    &89\\
+		62    &34  & -96  &   0\\
+		119     &2    &44 & -165
+	\end{pmatrix},
+	Q^3_{[12]}=Q^3_{[21]}=\begin{pmatrix}
+		18&    -8&     0&   -10\\
+		11  &   4   &-26  &  11\\
+		16    & 2   &-18    & 0\\
+		12    & 7    &-8   &-11
+	\end{pmatrix},\\
+	&Q^3_{[13]}=Q^3_{[31]}=\begin{pmatrix}
+		-36&    16&     0&    20\\
+		8   &-32     &7    &17\\
+		13    & 6  & -19     &0\\
+		21     &2     &6   &-29
+	\end{pmatrix},
+	Q^3_{[23]}=Q^3_{[32]}=\begin{pmatrix}
+		-54&    24&     0 &   30\\
+		16   &-51&     6   & 29\\
+		24  &  10  & -34   &  0\\
+		37    & 4     &8  & -49
+	\end{pmatrix}.
+\end{align*}
+
+\end{document}
